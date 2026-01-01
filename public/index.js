@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Typed.js configuration
     const typed = new Typed('#typed-text', {
-        strings: ['Computer Science Student', 'Data Science Enthusiast', 'Problem Solver', 'Innovator'],
+        strings: ['Aspiring Cybersecurity Professional', 'Fascinated by AI & Data Intelligence', 'Data Science Enthusiast', 'Continuous Learnier', 'Problem Solver', 'Innovation-Driven'],
         typeSpeed: 50,
         backSpeed: 30,
         backDelay: 1500,
@@ -103,7 +103,7 @@ console.log(fibonacci(10));
     const commands = {
         help: 'Available commands: help, about, skills, projects, resume, clear, cd [section]',
         about: 'Hi, I\'m Shriya Rasale, a Computer Science student passionate about technology!',
-        skills: 'My skills include: Python, Java, JavaScript, and Machine Learning',
+        skills: 'My skills include: Python, Java, Gosu, AWS, JavaScript, and Machine Learning. Check out my resume for more details about my skills!',
         internships: 'Check out my internships section to see what I\'ve been working on!',
         projects: 'Check out my projects section to see what I\'ve been working on!',
         resume: 'View my resume to learn more about my experience and qualifications.',
